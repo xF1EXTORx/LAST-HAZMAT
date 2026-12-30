@@ -1,10 +1,10 @@
-# ☣ LAST HAZMAT 0.6.16 · Последний Хазмат
+# ☣ LAST HAZMAT 0.6.18 · Последний Хазмат
 
 Гонки на коптерах для стримеров и их зрителей. Зритель пишет `!play` в чате и попадает в общее лобби. Стример выбирает трассу, запускает гонку и управляет камерой. **До 100 пилотов, 6 карт, одиночные заезды и Grand Prix.**
 
-**[Скачать LAST HAZMAT 0.6.16 для Windows x64 · EXE, 20,8 МБ](https://github.com/xF1EXTORx/LAST-HAZMAT/raw/refs/heads/main/LAST_HAZMAT_0.6.16.exe)**
+**[Скачать LAST HAZMAT 0.6.18 для Windows x64 · EXE, 20,8 МБ](https://github.com/xF1EXTORx/LAST-HAZMAT/raw/refs/heads/main/LAST_HAZMAT_0.6.18.exe)**
 
-На Windows 10 или 11 x64 скачайте и запустите один файл `LAST_HAZMAT_0.6.16.exe`. Для запуска нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/#download). Зрителям достаточно чата трансляции.
+На Windows 10 или 11 x64 скачайте и запустите один файл `LAST_HAZMAT_0.6.18.exe`. Для запуска нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/#download). Зрителям достаточно чата трансляции.
 
 [Как запустить гонку](#start) · [Подключение чатов](#chats) · [Настройка OBS](#obs) · [Команды зрителей](#commands) · [Управление](#controls)
 
@@ -89,18 +89,20 @@
 
 ## Что изменилось с 0.6.12
 
+- **0.6.18:** улучшена обработка кадров DirectX в обоих режимах вывода OBS на Windows 10 и 11. Временно занятый буфер больше не вызывает сброс режима вывода; искусственный лимит FPS не добавлен. Игровая механика и настройки не изменены. Перед эфиром проверьте захват с вашей конфигурацией OBS.
+
 - К Twitch добавились YouTube, Kick и VK Видео Live. Все зрители могут участвовать в одной гонке.
 - В Windows появился автоматический вывод для OBS, счётчик скорости передачи кадров и меню выхода по **Esc**.
 - В **0.6.16** игра обрабатывает массовый вход зрителей группами и обновляет только изменившиеся строки списка пилотов. Исправлен скачок камеры после паузы.
 - Новые пилоты и боты начинают с комплекта 1/1/1. Аватар Twitch загружается по команде.
 
 <details>
-<summary>Проверить файл LAST_HAZMAT_0.6.16.exe</summary>
+<summary>Проверить файл LAST_HAZMAT_0.6.18.exe</summary>
 
-В PowerShell из папки с игрой выполните `Get-FileHash .\LAST_HAZMAT_0.6.16.exe -Algorithm SHA256` и сравните результат с контрольной суммой.
+В PowerShell из папки с игрой выполните `Get-FileHash .\LAST_HAZMAT_0.6.18.exe -Algorithm SHA256` и сравните результат с контрольной суммой.
 
 ```text
-1b507f5ed942426ceecd929c68862076cfaa27d7e0eb093768f961155a433aae
+aeee96812d2a65e2a35e1ee45da31dd6361167da66ac698f9c067d856c7d0bae
 ```
 
 </details>
